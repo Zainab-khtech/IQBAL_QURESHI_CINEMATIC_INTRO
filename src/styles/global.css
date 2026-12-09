@@ -11,7 +11,7 @@ html,body,#root{margin:0;height:100%;overflow:hidden;background:var(--bg)}
 .canvas-wrap{position:absolute;inset:0}
 .name-wrap{position:absolute;left:0;right:0;bottom:calc(13vh + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;pointer-events:none}
 .name{position:relative;overflow:hidden;font-family:'Cormorant Garamond','Times New Roman',serif;font-weight:500;color:var(--text);
-  font-size:clamp(1.15rem,3.6vw,2.6rem);letter-spacing:.42em;margin-right:-.42em;white-space:nowrap;padding:.2em .1em}
+font-size:clamp(1.5rem,4.8vw,3.5rem);letter-spacing:.42em;margin-right:-.42em;white-space:nowrap;padding:.2em .1em}
 .nl{display:inline-block;opacity:0;white-space:pre}
 .name-sweep{position:absolute;inset:0;pointer-events:none;mix-blend-mode:overlay;
   background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.9) 50%,transparent 60%);transform:translateX(-120%)}
